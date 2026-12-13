@@ -53,7 +53,7 @@ h1 em{font-style:italic;color:var(--accent)}
 .cell>label,.cell>.lbl{display:block;font-size:9px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);margin:0 0 4px}
 .cell input,.cell select{width:100%;height:26px;border:0;border-bottom:1px solid var(--line);background:transparent;padding:0 0 2px;font:15px/1.4 var(--serif)}
 .cell input:focus,.cell select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
-.themebar button:focus-visible,.syncbtn:focus-visible,.star:focus-visible,.dclose:focus-visible,.openrec:focus-visible,.saved li:focus-visible,#sentinel:focus-visible,#clearFilters:focus-visible,#qclear:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.themebar button:focus-visible,.syncbtn:focus-visible,.star:focus-visible,.dclose:focus-visible,.openrec:focus-visible,.saved li:focus-visible,#sentinel:focus-visible,#clearFilters:focus-visible,#qclear:focus-visible,.seg button:focus-visible,.morefilters>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 232px}
 .browse{padding:22px 30px 70px;min-width:0}
 .count-line{display:flex;justify-content:space-between;font:11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--sub);margin-bottom:12px}
@@ -121,7 +121,7 @@ body:has(.detail.open)::before{content:"";position:fixed;inset:0;background:rgba
  .mast-top{display:block}
  .syndex{display:flex;align-items:center;gap:8px;margin-top:8px;text-align:left}
  #stamp{margin-left:auto;white-space:nowrap;font-size:10px}
- #syncmsg{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #syncmsg{font-size:11px}
  .seg{gap:2px}
  .seg button{text-align:center}
  .toolbar>.cell:has(#viewFilter){grid-row:3;grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:6px 12px}
@@ -130,24 +130,29 @@ body:has(.detail.open)::before{content:"";position:fixed;inset:0;background:rgba
  .kicker,.dek{display:none}
  h1{font-size:24px;margin:0;white-space:nowrap}
  .syndex{margin-left:auto;text-align:right;min-width:0;gap:2px}
- .syncbtn{padding:8px 10px}
+ .syncbtn{padding:10px 14px;min-height:44px}
  #stamp{font-size:10px}
- #syncmsg{font-size:9px}
+ #syncmsg{font-size:11px;cursor:pointer}
+ #syncmsg.expanded{white-space:normal}
  .themebar{margin-top:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
- .themebar button{flex:0 0 auto;font-size:9px;padding:4px 2px}
+ .themebar button{flex:0 0 auto;font-size:9px;padding:8px 6px;min-height:40px}
  .toolbar{grid-template-columns:repeat(3,minmax(0,1fr));position:sticky;top:0;z-index:6;background:var(--paper)}
+ .toolbar.collapsed>.cell:not(:first-child),.toolbar.collapsed>.morefilters{display:none}
  .toolbar .cell{padding:6px 8px}
  .toolbar .cell:first-child{grid-column:1/-1}
- .cell input,.cell select{font-size:13px;height:30px}
- .seg button{font-size:9px;letter-spacing:.04em;text-align:center}
+ .cell input,.cell select{font-size:13px;height:44px}
+ .seg button{font-size:10px;letter-spacing:.04em;text-align:center;height:44px}
  .seg button::after{content:none}
  .morefilters{grid-column:1/-1;grid-row:4;border-top:1px solid var(--line)}
- .morefilters>summary{padding:7px 12px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);cursor:pointer;list-style:none}
+ .morefilters>summary{padding:12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);cursor:pointer;list-style:none}
  .morefilters>summary::-webkit-details-marker{display:none}
  .moregrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
  .moregrid .cell:first-child{grid-column:auto}
  .layout{display:block}
- .sidebar{display:none}
+ .sidebar{display:flex;align-items:center;gap:10px;padding:6px 14px;border-bottom:1px solid var(--line);min-height:38px}
+ .sidebar h2,.sidebar .kicker,.sidebar .saved{display:none}
+ .sidebar .threshold{flex:1;margin:0}
+ #watchedcount{white-space:nowrap}
  .browse{padding:10px 10px 48px}
  .count-line{margin-bottom:8px}
  #grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 8px;border:0}
@@ -156,8 +161,8 @@ body:has(.detail.open)::before{content:"";position:fixed;inset:0;background:rgba
  .plate{border-radius:6px}
  .no{display:none}
  .name{font-size:12px;line-height:1.25;min-height:2.5em;margin-top:5px}
- .meta{display:none}
- .star{top:5px;right:5px;width:34px;height:34px;line-height:32px;font-size:17px;border-radius:6px}
+ .meta{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .star{top:4px;right:4px;width:48px;height:48px;line-height:46px;font-size:20px;border-radius:6px}
  #sentinel{padding:16px}
  .detail{padding:18px 16px 60px}
  .detail h2{font-size:26px}
@@ -170,11 +175,11 @@ body:has(.detail.open)::before{content:"";position:fixed;inset:0;background:rgba
    <h1>Isekai <em>Index</em></h1>
    <p class="dek">An offline register of anime that cross the boundary into another world. Every entry carries its full record; the index is yours to keep.</p></div>
   <div class="syndex"><button class="syncbtn" id="syncbtn">SYNC INDEX</button>
-   <div class="tiny" id="syncmsg">—</div><div class="tiny" id="stamp">—</div></div>
+   <div class="tiny" id="syncmsg" aria-live="polite">—</div><div class="tiny" id="stamp">—</div></div>
  </div>
  <div class="themebar" id="themes"></div>
 </header>
-<div class="toolbar">
+<div class="toolbar" id="toolbar">
  <div class="cell"><label for="q">Search the index</label><div class="qwrap"><input id="q" placeholder="title, synopsis, genre…" autocomplete="off"><button id="qclear" type="button" aria-label="Clear search" hidden>×</button></div></div>
  <div class="cell"><label for="sort">Order</label><select id="sort"><option value="popularity" selected>popularity</option><option value="relevance">relevance</option><option value="score">score</option><option value="favourites">favourites</option><option value="newest">newest</option><option value="id">accession</option></select></div>
  <div class="cell"><label for="format">Format</label><select id="format"><option value="">all</option><option>TV</option><option>MOVIE</option><option>ONA</option><option>OVA</option><option>SPECIAL</option></select></div>
@@ -247,6 +252,7 @@ function api(path,opts){
 }
 const THEMES=['newsprint','sepia','night','coal','oxblood','indigo','moss','blueprint'];
 let bookmarks=new Set(), offset=0, busy=false, done=false, gen=0, ctrl=null, view='unentered';
+let detailPopped=false;
 let loadError=false, lastFocus=null, focusStarId=null, syncFails=0, syncPrev='idle', savedGen=0, retryTimer=null;
 function announce(msg){$('srStatus').textContent=msg;}
 function clearRetryTimer(){if(retryTimer){clearInterval(retryTimer);retryTimer=null;}}
@@ -391,7 +397,7 @@ async function load(reset){
       let total=0;try{const s=await api('/api/stats').then(x=>x.json());total=s.count||0;}catch(e){}
       if(mine!==gen)return;
       let msg;
-      if(total===0)msg='No worlds indexed yet — press SYNC INDEX to begin.';
+      if(total===0)msg='No worlds indexed yet. Press SYNC INDEX to begin; first sync downloads 1000+ records and may take a few minutes, and it resumes if you leave and return.';
       else if(view==='entered')msg=filtered?'No entered worlds match these filters.':'No entered worlds yet — star a world to track it.';
       else if(view==='all')msg=filtered?'No worlds match these filters.':'No worlds indexed yet.';
       else msg=filtered?'No unentered worlds match these filters.':'Every world is entered — nothing left to browse.';
@@ -442,6 +448,7 @@ async function openDetail(id){
   $('dbody').replaceChildren(el('p','empty','Loading record…'),makeClose());
   $('dstate').textContent='';d.scrollTop=0;
   d.classList.add('open');d.setAttribute('aria-hidden','false');d.inert=false;
+  try{history.pushState({detail:true},'');}catch(e){}
   d.focus({preventScroll:true});
   try{
     const r=await api('/api/anime/'+id);if(!r.ok)throw new Error('record unavailable');
@@ -464,12 +471,20 @@ async function openDetail(id){
     const cb=$('dbody').querySelector('.dclose');if(cb)cb.focus({preventScroll:true});
   }
 }
+addEventListener('popstate',()=>{
+  const d=$('detail');
+  if(d.classList.contains('open')){detailPopped=true;closeDetail();}
+});
 function closeDetail(){
   const d=$('detail');if(!d.classList.contains('open'))return;
+  if(!detailPopped&&history.state&&history.state.detail){
+    detailPopped=true;history.back();return;
+  }
   d.classList.remove('open');d.setAttribute('aria-hidden','true');d.inert=true;
   ['masthead','toolbar','layout'].forEach(c=>{const n=document.querySelector('.'+c);if(n)n.inert=false;});
   if(lastFocus&&lastFocus.isConnected&&lastFocus.focus)lastFocus.focus({preventScroll:true});
   else{const x=$('grid').querySelector('.star')||$('sentinel');if(x)x.focus({preventScroll:true});}
+  detailPopped=false;
 }
 function applyTheme(name){
   if(!THEMES.includes(name))return;
@@ -567,7 +582,7 @@ function syncStatus(){
       if(syncPrev!=='error')announce('Sync failed. Checkpoint preserved. '+(reason||'Press RESUME INDEX.'));
     }else if(s.status==='done'){
       clearRetryTimer();
-      $('syncmsg').textContent='Index up to date';
+      $('syncmsg').textContent='Index up to date';announce('Sync complete. Index up to date.');
       renderSaved();updateProgress();
       if(wasRunning){const y=scrollY;load(true).then(()=>scrollTo(0,y));}
     }else{clearRetryTimer();$('syncmsg').textContent='—';}
@@ -577,6 +592,8 @@ function syncStatus(){
     if(syncFails++<6)setTimeout(syncStatus,Math.min(1500*syncFails,10000));
   });
 }
+$('syncmsg').onclick=()=>{$('syncmsg').classList.toggle('expanded');};
+addEventListener('scroll',()=>{const t=$('toolbar');if(t)t.classList.toggle('collapsed',scrollY>350);},{passive:true});
 $('syncbtn').onclick=()=>{
   if($('syncbtn').disabled)return;
   $('syncbtn').disabled=true;
