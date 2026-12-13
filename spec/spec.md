@@ -5,7 +5,7 @@
 | Artifact | `isekai_indexer.py` + one SQLite DB |
 | Date | 2026-12-04 |
 | Status | FROZEN (revision 0) |
-| Decisions | D1–D30 |
+| Decisions | D1–D31 |
 | Toolkit version | 0.1.13 |
 | Author | jjjardev (Oracle) |
 Context completeness: 100%
@@ -93,6 +93,7 @@ The Oracle has waived this prohibition for this personal educational project and
 - 3.6.17. The client MUST prevent infinite fetch-retry loops, keep the dialog close control stable across records, announce through one live region, avoid theme flash, use radiogroup semantics for the view filter, and preserve scroll on sync refresh (D28).
 - 3.6.18. A Monofile edition MAY ship under `monofile/` alongside the standalone artifact (hybrid UI plus CLI port for the Monofile Android host); it MUST NOT change standalone behaviour, the CLI/`serve` surface, or schema semantics (schema v12 tables and `user_state` keys are shared), and its storage/network differences MUST be documented in `monofile/README.md` (D29).
 - 3.6.19. Repository ownership and author identity are jjjardev under the JJJARDEV namespace, superseding the ownership clause of D14; this changes no artifact behaviour (D30).
+- 3.6.20. Current-facing documents MUST NOT name the predecessor toolkit or the companion project; the predecessor toolkit is described only as an unreleased variant of TAM (D31).
 
 ## 4. Error Handling
 
@@ -127,6 +128,7 @@ The Oracle has waived this prohibition for this personal educational project and
 - AC-18. The same watched control works from card, sidebar and dialog without scroll jumps or stale stars (D25).
 - AC-19. The `monofile/` edition parses as valid Monofile hybrid/python apps at schema version 12, and the standalone CLI, `serve` UI, database, and test suite are unchanged (D29).
 - AC-20. Identity documents (README author line, LICENSE copyright, spec header) name jjjardev as author/owner, and the standalone and Monofile editions behave as specified in AC-19 (D30).
+- AC-21. README, .gitignore, the spec evidence list, and code comments contain no predecessor-toolkit or companion-project names, and the gates and test suite pass (D31).
 
 ## 6. Open Questions
 
@@ -137,4 +139,4 @@ None. (D52)
 [#1] AniList Terms of Use — https://docs.anilist.co/guide/terms-of-use
 [#2] AniList Rate Limiting — https://docs.anilist.co/guide/rate-limiting
 [#3] AniList Pagination — https://docs.anilist.co/guide/graphql/pagination
-[#4] smoltome README — https://raw.githubusercontent.com/smolfiddle/smoltome/master/README.md
+[#4] companion single-file indexer README cited in D6 (full citation retained in the research vault)

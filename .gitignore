@@ -23,7 +23,8 @@ key.properties
 hoardcore.toml
 .secretignore
 
-# TAUNT process machinery — used during development, not part of the product.
+# Toolkit process machinery (an unreleased variant of TAM) — used during
+# development, not part of the product.
 # Kept locally (so the pipeline can still be run here) but never published.
 /workshop/
 /workshop.py

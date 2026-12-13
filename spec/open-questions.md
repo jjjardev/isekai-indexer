@@ -1,3 +1,3 @@
-# Open Questions — TAUNT
+# Open Questions
 
 None.

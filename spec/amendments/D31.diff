@@ -1,0 +1,6 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.20. Current-facing documents MUST NOT name the predecessor toolkit or the companion project; the predecessor toolkit is described only as an unreleased variant of TAM (D31).
+@@ -ac
++- AC-21. README, .gitignore, the spec evidence list, and code comments contain no predecessor-toolkit or companion-project names, and the gates and test suite pass (D31).

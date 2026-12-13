@@ -219,7 +219,7 @@ def normalize(media: dict) -> dict:
 
 
 # --------------------------------------------------------------------------- #
-# Storage layer (smoltome pattern: one SQLite file, WAL, idempotent writes)
+# Storage layer (single-file pattern: one SQLite file, WAL, idempotent writes)
 # --------------------------------------------------------------------------- #
 
 def connect(db_path: str) -> sqlite3.Connection:

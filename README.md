@@ -9,7 +9,7 @@
 </p>
 
 Author/owner: **jjjardev** (Jessie James Jarder)
-Built with TAUNT 0.1.13 (pure markdown + Python; no harness APIs).
+Built with an unreleased variant of TAM (The Artifact Method; pure markdown + Python, no harness APIs).
 
 One Python file (`isekai_indexer.py`), no pip packages, one SQLite database
 (`isekai.db`). Indexes every anime in AniList's Isekai tag with the complete
@@ -98,9 +98,8 @@ difference list and data notes (the two editions keep separate databases).
 Frozen at D20; complete context 100%; 7/7 verified research claims. The frozen
 spec records the Oracle waiver for AniList's educational-use clause, the
 rate-limited trickle policy (D2), the series-level watched tracker (D19), and
-the isekai portal/threshold design language (D20). TAUNT's toolkit machinery,
-vault, and gate receipts were used to build this project and are intentionally
-kept out of the published repository.
+the isekai portal/threshold design language (D20). The toolkit machinery
+(from an unreleased variant of TAM), vault, and gate receipts were used to
+build this project and are intentionally kept out of the published repository.
 
-MIT license. Upstream data: AniList GraphQL API; architecture reference:
-[smoltome](https://github.com/smolfiddle/smoltome).
+MIT license. Upstream data: AniList GraphQL API.
