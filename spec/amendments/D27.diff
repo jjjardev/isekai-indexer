@@ -1,0 +1,4 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -sync
++- 3.4.9. Sync failures MUST persist `sync_failed` and `last_error` while preserving the checkpoint; the next run MUST resume from it. Web sync MUST auto-retry up to three attempts with 30s/60s waits and expose the wait in status (D27).

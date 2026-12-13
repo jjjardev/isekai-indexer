@@ -1,0 +1,8 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -storage
++- 3.3.6. A `user_state` table in the same DB stores theme and bookmarks (D15).
+@@ -web
++- 3.6.4. The embedded client MUST render a cover grid with infinite scroll and a filter toolbar (D15).
++- 3.6.5. It MUST provide 8 themes, bookmarks with a saved-titles sidebar, and keyboard shortcuts (D15).
++- 3.6.6. The API MUST support offset pagination, GET/POST /api/state, and GET /api/bookmarks (D15).

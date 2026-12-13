@@ -1,0 +1,4 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -design
++- 3.6.14. Cover plates are square-cornered 2:3 portrait images; records and saved rows MUST be keyboard-operable; the detail panel MUST be a modal dialog with focus move/restore; starring and background sync MUST NOT jump scroll; status regions MUST be aria-live (D23).

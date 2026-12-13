@@ -1,0 +1,9 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -header
+-| Author | smolfiddle (Oracle) |
++| Author | jjjardev (Oracle) |
+@@ -web
++- 3.6.19. Repository ownership and author identity are jjjardev under the JJJARDEV namespace, superseding the ownership clause of D14; this changes no artifact behaviour (D30).
+@@ -ac
++- AC-20. Identity documents (README author line, LICENSE copyright, spec header) name jjjardev as author/owner, and the standalone and Monofile editions behave as specified in AC-19 (D30).

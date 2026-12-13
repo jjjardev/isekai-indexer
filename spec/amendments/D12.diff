@@ -1,0 +1,5 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -AC-3
+-- AC-3. `sync --max-pages 1 --db /tmp/x.db` stores at least 50 anime with non-null `raw_json` (D2, D9).
++- AC-3. `sync --max-pages 1 --db <temp>/x.db` stores at least 50 anime with non-null `raw_json` (D2, D9, D12).

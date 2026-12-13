@@ -1,0 +1,6 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.15. The filter toolbar MUST offer a three-way view control: UNENTERED (default), ENTERED, ALL; API `view=` with legacy `hide_watched=1` alias, and CLI `--watched-only` (D24).
+@@ -ac
++- AC-17. ENTERED view returns only watched indexed IDs and is mutually exclusive with UNENTERED (D24).

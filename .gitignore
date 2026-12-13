@@ -1,0 +1,42 @@
+# Runtime state
+*.db
+*.db-wal
+*.db-shm
+research/hoardcore_data/
+research/artifacts/
+research/evidence-map.json
+hoardcore_data/
+artifacts/
+
+# Python / tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Secrets and local credentials
+.webtap/
+tools/output/
+*.p12
+key.properties
+hoardcore.toml
+.secretignore
+
+# TAUNT process machinery — used during development, not part of the product.
+# Kept locally (so the pipeline can still be run here) but never published.
+/workshop/
+/workshop.py
+/workshop/state.json
+/workshop/state.lock
+/gates/
+/scripts/
+/tools/
+/references/
+/SKILL.md
+/AGENTS.md
+/CLAUDE.md
+/.opencode/
+/.agents/
+/.claude/
+/tests/test_smoke.py

@@ -1,0 +1,6 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.18. A Monofile edition MAY ship under `monofile/` alongside the standalone artifact (hybrid UI plus CLI port for the Monofile Android host); it MUST NOT change standalone behaviour, the CLI/`serve` surface, or schema semantics (schema v12 tables and `user_state` keys are shared), and its storage/network differences MUST be documented in `monofile/README.md` (D29).
+@@ -ac
++- AC-19. The `monofile/` edition parses as valid Monofile hybrid/python apps at schema version 12, and the standalone CLI, `serve` UI, database, and test suite are unchanged (D29).

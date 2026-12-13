@@ -1,0 +1,7 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -pagination
++- 3.4.6. Trickle sessions advance `last_page`; exhaustion resets it to 0 for the next cycle (D18).
++- 3.4.7. Two consecutive empty pages with hasNextPage=true abort the sync as an error (D18).
+@@ -ac
++- AC-12. Sequential trickle sessions fetch successive pages, and an empty-page loop is bounded (D18).

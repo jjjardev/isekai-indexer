@@ -1,0 +1,7 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.12. The toolbar MUST offer a HIDE ENTERED toggle, ON by default, excluding watched series from results; API `hide_watched=1` and CLI `--unwatched` MUST support it (D22).
++- 3.6.13. The watched star MUST have a 34 px hit area and a 20 px glyph (D22).
+@@ -ac
++- AC-15. HIDE ENTERED defaults on and removes watched IDs from results; star hit area is >=34 px (D22).

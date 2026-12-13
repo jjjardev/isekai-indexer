@@ -1,0 +1,8 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -serve
++- 3.5.8. `serve` MUST open the default browser to the UI unless `--no-browser` is given (D17).
+@@ -web
++- 3.6.8. The API MUST expose POST /api/sync and GET /api/sync/status; the UI MUST offer a sync control with progress (D17).
+@@ -ac
++- AC-11. Web sync updates the same DB via the checkpointed sync path and refuses a concurrent second sync (D17).

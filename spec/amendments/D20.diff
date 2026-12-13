@@ -1,0 +1,4 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -design
++- 3.6.10. The watched tracker MUST use portal/threshold language — "Worlds Entered", "N of M worlds", a hairline threshold, glyphs ◎ / ○ — and MUST NOT state the watch-everything goal explicitly (D20).

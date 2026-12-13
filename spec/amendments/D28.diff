@@ -1,0 +1,6 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.17. The client MUST prevent infinite retry loops, keep the dialog close control stable across records, announce status through a single live region, avoid theme flash, and preserve scroll on sync refresh (D28).
+@@ -perf
++- 3.7.5. HTTP payloads MUST exclude unused raw_json/description from list and detail responses; sync state writes MUST be batched; connections MUST avoid oversized per-request caches (D28).

@@ -1,0 +1,4 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -design
++- 3.6.11. The watched bookmark MUST be a star at the upper-right of the cover plate: ☆ unwatched, ★ in yellow when entered (D21, superseding D20's glyph clause only).

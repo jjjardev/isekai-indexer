@@ -1,0 +1,6 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -web
++- 3.6.16. Star state MUST update optimistically across grid, sidebar and dialog with rollback on failure; the record dialog MUST contain the watched control; empty states and filter clearing MUST be explicit; sync completion MUST refresh the grid (D25).
+@@ -ac
++- AC-18. The same watched control works from card, sidebar and dialog without scroll jumps or stale stars (D25).

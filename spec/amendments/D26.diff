@@ -1,0 +1,4 @@
+--- a/spec/spec.md
++++ b/spec/spec.md
+@@ -sync
++- 3.4.8. Sync MUST pace requests at >=3.5s by default with jitter, slow down when X-RateLimit-Remaining <=2, and accept a configurable interval floored at 3.0s (D26).
