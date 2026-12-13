@@ -2,6 +2,12 @@
 
 **Offline, single-file, zero-dependency isekai anime index.**
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Python-stdlib_only-3776AB?logo=python&logoColor=white" alt="Python standard library only">
+  <img src="https://img.shields.io/badge/SQLite-1_file-003B57?logo=sqlite&logoColor=white" alt="Single SQLite database">
+</p>
+
 Author/owner: **jjjardev** (Jessie James Jarder)
 Built with TAUNT 0.1.13 (pure markdown + Python; no harness APIs).
 
@@ -22,6 +28,10 @@ python3 isekai_indexer.py selftest
 ```
 
 ## Web UI
+
+<p align="center">
+  <img src="docs/screenshot-serve.png" alt="Isekai Index web UI: cover grid, filter toolbar, eight themes and Worlds Entered tracker" width="860">
+</p>
 
 `serve` opens an editorial-index catalogue: a cover-plate grid with infinite
 scroll, numbered entries, and a filter toolbar (search, order, format, year,
